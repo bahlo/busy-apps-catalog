@@ -2,7 +2,7 @@ sourcecode:
   type: git
   location:
     origin: https://github.com/bahlo/busybar-elgato-key-light-remote.git
-    commit_sha: 27ebb9c6ff941676eb23e42d41b627f3111d55c2
+    commit_sha: 6adca86d21a69e03f9921a59824634652916ee67
 
 category: smart-home
 
@@ -14,18 +14,16 @@ description: |
   presets. The app runs on the BUSY Bar itself and talks to the light over your
   network.
 
-  Changing the light currently needs a small relay running on a computer on your
-  network due to the Key Lights only supporting HTTP/1.1 requests.
+  **Requires at least firmware 1.5.1**
 
   ## Setup
 
   1. Install the app
-  2. Start the relay on a computer in your network
-  3. Enter the IP address of the relay in your BUSY Bar's web interface
+  2. Enter the IP address of the relay in your BUSY Bar's web interface
 
 changelog: |
-  First release: You can turn a light on or off and control brightness,
-  temperature. There's four presets available.
+  This release drops the need for a relay. It also requires version 1.5.1 of the
+  BUSY Bar firmware.
 
 screenshots:
   - screenshots/front-1.png
